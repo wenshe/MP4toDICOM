@@ -1,0 +1,17 @@
+# Python cache/virtual env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated/output media files
+output.dcm
+input.MP4
+input.mp4
+output_images/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
