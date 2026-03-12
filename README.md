@@ -1,4 +1,8 @@
-﻿# MP4ToImages
+﻿# ⚠️ 生成聲明
+本專案之程式碼主要由 OpenAI Codex 生成，內容僅供參考與開發輔助使用。
+使用前請自行審查、測試與驗證，並自行承擔導入與執行風險。
+
+# MP4ToImages
 
 將 MP4 檔案的每一個 frame 轉成 PNG 圖片。
 
@@ -49,3 +53,4 @@ python mp4todicom.py input.mp4 output.dcm --patient-id MRN123456
 ```bash
 python mp4todicom.py input.mp4 output.dcm --patient-id MRN123456 --patient-name "DOE^JOHN" --study-description "Video Conversion" --series-description "SC Multi-frame" --jpeg-quality 90
 ```
+
